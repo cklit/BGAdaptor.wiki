@@ -9,6 +9,8 @@ If you have a Beoremote Halo, BGAdaptor can give your old deck its own control p
 3. Press **Connect** to confirm.
 4. The deck's controls appear as a page on the Halo. Its title matches the **Adaptor Name** you've set.
 
+> A Halo can only be controlled by one client at a time. If you're already using its custom pages for something else — for example through a Beoliving Intelligence system — don't also link it here, or the two will fight over it.
+
 ## What you can turn on or off
 
 - **On wake-up: Jump to player controls if a deck is playing** — determine if the custom Halo page should show automatically when you approach the Halo. This setting only applies when the deck is playing. If disabled, swipe up on Halo to reach the custom page.

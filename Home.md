@@ -1,11 +1,18 @@
 Welcome to the BGAdaptor wiki!
 
-BGAdaptor connects an old Bang & Olufsen player — a Beogram turntable, a Beocord tape deck, or a Beogram CD player — to a modern networked B&O music system. Play a record and your B&O system picks it up automatically; the adaptor also shows up in Home Assistant, gets you a control page on a Beoremote Halo, and can auto-join a second speaker in the room whenever you start playing.
+The BGAdaptor connects a vintage Data Link source (Beogram/Beogram CD/Beocord) to a modern Bang & Olufsen product, turning it into a fully integrated source:
+
+- Select Line-in and the Data Link source starts playing
+- Switch source and it stops
+- Send the product to standby and the Data Link source turns off.
+
+Your Data Link source behaves like a native source — controllable from the product itself, the B&O app, a Beoremote One or a Beoremote Halo.
 
 ## Setting it up
 
-1. [Getting Started](Getting-Started) — wire it up, connect it to WiFi, link it to your B&O product.
-2. [Updating Firmware](Updating-Firmware) — how to update firmware on BGAdaptor.
+1. [Compatibility](Compatibility) — check your B&O product and deck are supported.
+2. [Getting Started](Getting-Started) — wire it up, connect it to WiFi, link it to your B&O product.
+3. [Updating Firmware](Updating-Firmware) — how to update firmware on BGAdaptor.
 
 ## Daily use
 
@@ -13,6 +20,7 @@ BGAdaptor connects an old Bang & Olufsen player — a Beogram turntable, a Beoco
 
 ## Optional features
 
+- [Beoremote One](Beoremote-One) — control your deck from a Beoremote One BT, no setup needed
 - [Beoremote Halo](Beoremote-Halo) — control your deck from a Halo tactile remote
 - [Peer Mode](Peer-Mode) — link two adaptors so both decks show up on one Halo
 - [Auto-Expand to Another Speaker](Auto-Expand-Beolink) — automatically pull a second room into playback
@@ -20,6 +28,7 @@ BGAdaptor connects an old Bang & Olufsen player — a Beogram turntable, a Beoco
 
 ## Reference
 
+- [REST Commands](REST-Commands) — control the deck from your own scripts or control system
 - [Troubleshooting and FAQ](Troubleshooting)
 
 ---
