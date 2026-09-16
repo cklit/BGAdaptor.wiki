@@ -16,5 +16,5 @@
 - [Home Assistant Integration](Home-Assistant-MQTT)
 
 **Reference**
-- [REST Commands](REST-Commands)
+- [Connecting to Other Control Systems](REST-Commands)
 - [Troubleshooting](Troubleshooting)

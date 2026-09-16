@@ -28,7 +28,7 @@ Your Data Link source behaves like a native source — controllable from the pro
 
 ## Reference
 
-- [REST Commands](REST-Commands) — control the deck from your own scripts or control system
+- [Connecting to Other Control Systems](REST-Commands) — control the deck and read playback state from your own scripts or control system
 - [Troubleshooting and FAQ](Troubleshooting)
 
 ---
