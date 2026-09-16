@@ -26,9 +26,9 @@ Your Data Link source behaves like a native source — controllable from the pro
 - [Auto-Expand to Another Speaker](Auto-Expand-Beolink) — automatically pull a second room into playback
 - [Home Assistant Integration](Home-Assistant-MQTT) — playback state and controls in Home Assistant
 
-## Reference
+## Other
 
-- [Connecting to Other Control Systems](REST-Commands) — control the deck and read playback state from your own scripts or control system
+- [Connecting to Other Control Systems](Other-Control-Systems) — control the deck and read playback state from your own scripts or control system
 - [Troubleshooting and FAQ](Troubleshooting)
 
 ---

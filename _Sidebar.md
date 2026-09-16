@@ -15,6 +15,6 @@
 - [Auto-Expand to Another Speaker](Auto-Expand-Beolink)
 - [Home Assistant Integration](Home-Assistant-MQTT)
 
-**Reference**
-- [Connecting to Other Control Systems](REST-Commands)
+**Other**
+- [Connecting to Other Control Systems](Other-Control-Systems)
 - [Troubleshooting](Troubleshooting)
