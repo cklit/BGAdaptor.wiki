@@ -2,9 +2,9 @@
 
 ## What you'll need
 
-- A BGAdaptor box connected to your WiFi network
+- BGAdaptor hardware
 - Your Beogram CD/Beogram/Beocord deck, wired to the adaptor
-- A modern B&O music system on the same network
+- A modern B&O music system (ASE/Mozart) connected to the network
 - A phone, tablet, or computer to perform the setup
 
 ## Wiring the deck
