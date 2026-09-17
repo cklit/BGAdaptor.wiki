@@ -6,6 +6,8 @@ The control page is what you'll open day to day at `http://beogram.local/` (or t
 
 Shows what the deck is doing right now — playing/stopped, current track (CD only), and Play/Stop/Next/Previous buttons — and updates the moment something changes, without needing to refresh the page. If you've linked a [peer adaptor](Peer-Mode), its deck's controls appear here too, in their own card.
 
+<img src="bgadaptor_bg.png" width="627px" alt="BGAdaptor control page front page, showing the Beogram card with State and Play/Stop/Next/Previous buttons, and the Settings section">
+
 ## Settings menu
 
 Everything else lives behind the settings menu on the control page:

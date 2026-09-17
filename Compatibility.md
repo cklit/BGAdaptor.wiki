@@ -18,7 +18,7 @@ Compatible with any **Bang & Olufsen Connected Audio** product that has a **Line
 | CD player | Beogram CD 50, 3300, 3500, 4500, 5500, 6500, 7000 |
 | Tape deck | Beocord 3500, 4500, 5000, 5500, 6500, 7000, and other Data Link-equipped models |
 
-¹ Needs a built-in RIAA pre-amp. If yours doesn't have one, you can add a [OneRemote RIAA pre-amp](https://shop.oneremote.dk/shop/69068-riaa-forstaerker/121270-riaa-iii-forforstaerker) with Data Link passthrough in between.
+¹ These have both Data Link and a built-in RIAA pre-amp. If your record player isn't listed, it's either because it doesn't have Data Link at all, or because it has Data Link but no built-in pre-amp — if it's the latter, it'll still work if you add a [OneRemote RIAA pre-amp](https://shop.oneremote.dk/shop/69068-riaa-forstaerker/121270-riaa-iii-forforstaerker) with Data Link passthrough in between.
 
 ## Things to know either way
 
