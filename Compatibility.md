@@ -13,7 +13,7 @@ Compatible with any **Bang & Olufsen Connected Audio** product that has a **Line
 ## Your deck (Data Link source, 7-pin DIN)
 
 > [!IMPORTANT]
-> Make sure the deck's DIN plug has all **7 pins** connected. Two of the pins are removable, and some decks or cables have them removed — if they're missing, Data Link communication won't work and BGAdaptor won't be able to control the deck.
+> Make sure the deck's DIN plug has all **7 pins** connected. Two of the pins are removable, and some decks have them removed — if they're missing, Data Link communication won't work and BGAdaptor won't be able to control the deck.
 
 | Type | Supported models |
 |---|---|

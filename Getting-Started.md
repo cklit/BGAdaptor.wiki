@@ -4,18 +4,18 @@
 
 - BGAdaptor hardware
 - Your Beogram CD/Beogram/Beocord deck, wired to the adaptor
-- A modern B&O music system (ASE/Mozart) connected to the network
+- A connected Bang & Olufsen music system (ASE/Mozart) on the same network
 - A phone, tablet, or computer to perform the setup
 
 ## Wiring the deck
 
 1. **Deck to adaptor:** connect the deck's Data Link cable to the adaptor's DIN socket.
-2. **Adaptor to B&O product:** how you do this depends on which input your B&O product has free:
+2. **Adaptor to B&O product:** connect your deck to the Bang & Olufsen product using one of the following inputs:
 
    - **Line-in (analogue):** run a 3.5mm stereo jack cable from the adaptor straight into your B&O product's Line-in input. ([diagram](connection-analogue.png))
    - **Optical (digital):** Beogram CD's digital output is coaxial, so you'll need a coaxial-to-optical converter in between, then an optical cable into your B&O product. ([diagram](connection-digital.png))
 
-   Whichever you use, you'll select the matching **Input Source** (Line-In or Optical) later in setup — see below.
+   Whichever you use, you'll select the matching **Input source** (Line-In or Optical) later in setup — see below.
 
 3. **Power:** the adaptor needs a 5V USB supply — either a regular USB power adapter, or, if your B&O product has a spare USB port, power it from there instead.
 
