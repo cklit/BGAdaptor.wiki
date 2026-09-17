@@ -9,7 +9,22 @@
 
 ## Wiring the deck
 
-Connect the deck's Datalink cable to the adaptor's DIN connector. Run a 3.5mm stereo jack cable to your B&O speaker. Connect a USB-C cable to power the box on.
+![BGAdaptor, showing the Data Link DIN connector](beogram-adaptor.jpeg)
+
+1. **Deck to adaptor:** connect the deck's Data Link cable to the adaptor's DIN socket.
+2. **Adaptor to B&O product:** how you do this depends on which input your B&O product has free:
+
+   - **Line-in (analogue):** run a 3.5mm stereo jack cable from the adaptor straight into your B&O product's Line-in input.
+
+     ![Analogue connection: deck, adaptor, 3.5mm jack cable, B&O product](connection-analogue.png)
+
+   - **Optical (digital):** Beogram CD's digital output is coaxial, so you'll need a coaxial-to-optical converter in between, then an optical cable into your B&O product.
+
+     ![Digital connection: deck, adaptor, coaxial to optical converter, B&O product](connection-digital.png)
+
+   Whichever you use, you'll select the matching **Input Source** (Line-In or Optical) later in setup — see below.
+
+3. **Power:** the adaptor needs a 5V USB supply — either a regular USB power adapter, or, if your B&O product has a spare USB port, power it from there instead.
 
 ## First boot
 
