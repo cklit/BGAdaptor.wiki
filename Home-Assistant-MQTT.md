@@ -14,8 +14,8 @@ BGAdaptor can show up automatically in Home Assistant as a device, giving you:
 3. Save. The adaptor restarts and should appear as a new device in Home Assistant shortly after (via MQTT auto-discovery — no manual entity setup needed on the Home Assistant side). _Tip: search for BGAdaptor in your Devices._
 
 <p align="center">
-<img src="bgadaptor_mqtt.png" width="612px" alt="MQTT broker settings on the BGAdaptor control page">
-<img src="bgadaptor_home_assistant.png" width="612px" alt="BGAdaptor device page in Home Assistant, showing Controls and Sensors">
+<img src="bgadaptor_mqtt.png" width="45%" alt="MQTT broker settings on the BGAdaptor control page">
+<img src="bgadaptor_home_assistant.png" width="45%" alt="BGAdaptor device page in Home Assistant, showing Controls and Sensors">
 </p>
 
 ## Requirements
