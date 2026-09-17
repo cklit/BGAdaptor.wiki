@@ -25,8 +25,8 @@ Your Data Link source behaves like a native source — controllable from the pro
 
 - [Beoremote One](Beoremote-One) — control your deck from a Beoremote One BT, no setup needed
 - [Beoremote Halo](Beoremote-Halo) — control your deck from a Halo tactile remote
-- [Peer Mode](Peer-Mode) — link two adaptors so both decks show up on one Halo
 - [Auto-Expand to Another Speaker](Auto-Expand-Beolink) — automatically pull a second room into playback
+- [Peer Mode](Peer-Mode) — link two adaptors so both decks show up on one Halo
 - [Home Assistant Integration](Home-Assistant-MQTT) — playback state and controls in Home Assistant
 
 ## Other

@@ -12,8 +12,8 @@
 **Optional features**
 - [Beoremote One](Beoremote-One)
 - [Beoremote Halo](Beoremote-Halo)
-- [Peer Mode](Peer-Mode)
 - [Auto-Expand to Another Speaker](Auto-Expand-Beolink)
+- [Peer Mode](Peer-Mode)
 - [Home Assistant Integration](Home-Assistant-MQTT)
 
 **Other**
