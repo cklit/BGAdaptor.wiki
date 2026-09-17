@@ -4,7 +4,7 @@ If you have a Beoremote One BT connected to your Bang & Olufsen connected speake
 
 ## How to use it
 
-1. Select **Line-in** on your B&O product (from the product itself, the app, or another remote) to start the deck. Alternatively, store the source on a [avourite](Favourites).
+1. Select **Line-in** on your B&O product (from the product itself, the app, or another remote) to start the deck. Alternatively, store the source on a [Favourite](Favourites).
 2. Press **List** on the Beoremote One and make sure **Control** is highlighted.
 3. Use ▶, ⏸, ⏮, ⏭ to control the deck.
    - If a CD player is connected, the digit keys also work — press a number to jump straight to that track.
