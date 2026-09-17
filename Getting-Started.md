@@ -9,18 +9,11 @@
 
 ## Wiring the deck
 
-![BGAdaptor, showing the Data Link DIN connector](beogram-adaptor.jpeg)
-
 1. **Deck to adaptor:** connect the deck's Data Link cable to the adaptor's DIN socket.
 2. **Adaptor to B&O product:** how you do this depends on which input your B&O product has free:
 
-   - **Line-in (analogue):** run a 3.5mm stereo jack cable from the adaptor straight into your B&O product's Line-in input.
-
-     ![Analogue connection: deck, adaptor, 3.5mm jack cable, B&O product](connection-analogue.png)
-
-   - **Optical (digital):** Beogram CD's digital output is coaxial, so you'll need a coaxial-to-optical converter in between, then an optical cable into your B&O product.
-
-     ![Digital connection: deck, adaptor, coaxial to optical converter, B&O product](connection-digital.png)
+   - **Line-in (analogue):** run a 3.5mm stereo jack cable from the adaptor straight into your B&O product's Line-in input. ([diagram](connection-analogue.png))
+   - **Optical (digital):** Beogram CD's digital output is coaxial, so you'll need a coaxial-to-optical converter in between, then an optical cable into your B&O product. ([diagram](connection-digital.png))
 
    Whichever you use, you'll select the matching **Input Source** (Line-In or Optical) later in setup — see below.
 
@@ -53,6 +46,7 @@ From the Control page:
 
 Once linked, playing the deck should switch your B&O product to the right source and start playing automatically. From here, everything else is optional — pick whichever of these you want:
 
+- [Starting Playback with a Favourite](Favourites) — start the deck with one button press, without opening the app first
 - [Beoremote Halo](Beoremote-Halo) — add a custom player page to Beoremote Halo
 - [Home Assistant Integration](Home-Assistant-MQTT) — playback state and buttons in Home Assistant
 - [Auto-Expand to Another Speaker](Auto-Expand-Beolink) — auto-expand to a second room when the deck starts playing

@@ -8,6 +8,8 @@ The BGAdaptor connects a vintage Data Link source (Beogram/Beogram CD/Beocord) t
 
 Your Data Link source behaves like a native source — controllable from the product itself, the B&O app, a Beoremote One or a Beoremote Halo.
 
+![BGAdaptor, showing the Data Link DIN connector](beogram-adaptor.jpeg)
+
 ## Setting it up
 
 1. [Compatibility](Compatibility) — check your B&O product and deck are supported.
@@ -17,6 +19,7 @@ Your Data Link source behaves like a native source — controllable from the pro
 ## Daily use
 
 - [Using the Control Page](Using-the-Control-Page) — the page you'll use day to day to check status and change settings
+- [Starting Playback with a Favourite](Favourites) — start the deck with one button press, from the product or a Beoremote One
 
 ## Optional features
 

@@ -13,3 +13,5 @@ If you have a Beoremote One BT, you don't need to set anything up in BGAdaptor t
 
 - Track/Next/Previous can't be changed from the Bang & Olufsen app, and not from another room that's joined the experience — only from the product itself or a remote.
 - This is separate from [Beoremote Halo](Beoremote-Halo) support — you can use a Beoremote One BT and a Beoremote Halo at the same time, they don't conflict with each other.
+
+You can also start the deck straight from a favourite, instead of manually selecting Line-in first — see [Starting Playback with a Favourite](Favourites).

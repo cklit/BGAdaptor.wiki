@@ -7,6 +7,7 @@
 
 **Daily use**
 - [Using the Web Control Page](Using-the-Control-Page)
+- [Starting Playback with a Favourite](Favourites)
 
 **Optional features**
 - [Beoremote One](Beoremote-One)
