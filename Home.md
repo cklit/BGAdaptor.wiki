@@ -1,4 +1,4 @@
-Welcome to the BGAdaptor wiki!
+# BGAdaptor Wiki
 
 The BGAdaptor connects a vintage Data Link source (Beogram/Beogram CD/Beocord) to a modern Bang & Olufsen product, turning it into a fully integrated source:
 
