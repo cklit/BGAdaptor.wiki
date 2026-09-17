@@ -1,4 +1,4 @@
-# Using the Web Page
+# Using the Control Page
 
 The control page is what you'll open day to day at `http://beogram.local/` (or the adaptor's IP address).
 
@@ -21,4 +21,7 @@ Everything else lives behind the settings menu on the control page:
 ## Resetting things
 
 - **Reset WiFi** — forgets your WiFi network and puts the adaptor back into first-time setup mode. Use this if you're moving the adaptor to a new network. Everything else (product link, Halo, MQTT, etc.) stays as you left it.
-- **Factory reset** — wipes everything, including WiFi, and starts over from scratch. 
+- **Factory reset** — wipes everything, including WiFi, and starts over from scratch.
+
+> [!CAUTION]
+> Factory reset can't be undone. If a [peer adaptor](Peer-Mode) is linked, it's unlinked first so it notices immediately — but every other setting (product link, Halo, MQTT, names) is gone for good.

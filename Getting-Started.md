@@ -28,8 +28,8 @@
 3. Pick your home WiFi network and enter its password. The adaptor reboots onto your network.
 4. Open `http://beogram.local/` in a browser (or find its IP address on your router) to reach the adaptor's Control page.
 
-> The `BGAdaptor` network is only there for initial setup — it disappears once the adaptor is connected to your WiFi.
-> The `BGAdaptor` network will appear if the adaptor cannot reach the defined WiFi network.
+> [!NOTE]
+> The `BGAdaptor` network is only there for initial setup — it disappears once the adaptor is connected to your WiFi, and reappears automatically if the adaptor ever can't reach that network again.
 
 ## Setting the type and linking to your B&O product
 

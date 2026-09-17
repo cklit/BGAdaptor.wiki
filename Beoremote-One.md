@@ -11,5 +11,7 @@ If you have a Beoremote One BT connected to your Bang & Olufsen connected speake
 
 ## Limitations
 
-- Track/Next/Previous can't be changed from the Bang & Olufsen app, and not from another room that's joined the experience — only from the product itself or a remote.
-- This is separate from [Beoremote Halo](Beoremote-Halo) support — you can use a Beoremote One BT and a Beoremote Halo at the same time, they don't conflict with each other.
+> [!NOTE]
+> Track/Next/Previous can't be changed from the Bang & Olufsen app, and not from another room that's joined the experience — only from the product itself or a remote.
+
+This is separate from [Beoremote Halo](Beoremote-Halo) support — you can use a Beoremote One BT and a Beoremote Halo at the same time, they don't conflict with each other.

@@ -9,6 +9,7 @@ If you have a Beoremote Halo, BGAdaptor can give your old deck its own control p
 3. Press **Connect** to confirm.
 4. The deck's controls appear as a page on the Halo. Its title matches the **Adaptor Name** you've set.
 
+> [!WARNING]
 > A Halo can only be controlled by one client at a time. If you're already using its custom pages for something else — for example through a Beoliving Intelligence system — don't also link it here, or the two will fight over it.
 
 ## What you can turn on or off
@@ -19,6 +20,7 @@ If you have a Beoremote Halo, BGAdaptor can give your old deck its own control p
 
 ## What to expect
 
+- Start playback by pressing the PLAY button. Easy access to Next and Previous.
 - Track number (for CD's) and playback state (playing/stopped/standby) update on the Halo automatically as the deck plays.
 - If you rename the adaptor or change what's linked to it, the Halo page briefly disappears and reappears with the new details — that's normal.
 - BGAdaptor only sends updates to the Halo while its screen is on, to save power — when it wakes up, it catches up almost instantly, so you shouldn't notice any delay.

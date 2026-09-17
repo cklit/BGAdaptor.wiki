@@ -23,6 +23,8 @@ Both adaptors need to be on the same home network for this to work.
 
 ## Things to know
 
-- If you want to remove the peer, just pick **None** in the dropdown menu on the **Peer** page. Remember to press **Save** to confirm the choice.
-- Using the peer's deck's *own* local controls doesn't automatically stop the primary's deck, even with Auto-stop on.
-- If the peer adaptor is temporarily unreachable (WiFi hiccup, powered off), button presses aimed at it may be dropped rather than queued up — this is intentional, so a stuck connection can't freeze the rest of the Halo.
+If you want to remove the peer, just pick **None** in the dropdown menu on the **Peer** page. Remember to press **Save** to confirm the choice.
+
+> [!NOTE]
+> - Using the peer's deck's *own* local controls doesn't automatically stop the primary's deck, even with Auto-stop on.
+> - If the peer adaptor is temporarily unreachable (WiFi hiccup, powered off), button presses aimed at it may be dropped rather than queued up — this is intentional, so a stuck connection can't freeze the rest of the Halo.
