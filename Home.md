@@ -8,7 +8,7 @@ The BGAdaptor connects a vintage Data Link source (Beogram/Beogram CD/Beocord) t
 
 Your Data Link source behaves like a native source — controllable from the product itself, the B&O app, a Beoremote One or a Beoremote Halo.
 
-<img src="beogram-adaptor.jpeg" width="400px" alt="BGAdaptor, showing the Data Link DIN connector">
+<p align="center"><img src="beogram-adaptor.jpeg" width="400px" alt="BGAdaptor, showing the Data Link DIN connector"></p>
 
 ## Setting it up
 
