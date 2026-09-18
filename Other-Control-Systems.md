@@ -20,6 +20,20 @@ Example:
 curl --location --request POST 'http://192.168.100.37/command/next'
 ```
 
+### Jumping to a track (CD players only)
+
+```
+POST <ip>/command/track
+```
+
+Takes a `number` parameter — 1 or 2 digits, 1–99, no leading zero — and queues the same digit-entry sequence the remote uses to jump straight to that track. Responds `202` once it's queued, or `400` if the number isn't valid.
+
+Example:
+
+```bash
+curl --location --request POST 'http://192.168.100.37/command/track' --data 'number=7'
+```
+
 ## Reading the current status
 
 ```
