@@ -31,7 +31,7 @@ Takes a `number` parameter — 1 or 2 digits, 1–99, no leading zero — and qu
 Example:
 
 ```bash
-curl --location --request POST 'http://192.168.100.37/command/track' --data 'number=7'
+curl --location --request POST 'http://192.168.100.37/command/track?number=7'
 ```
 
 ## Reading the current status
